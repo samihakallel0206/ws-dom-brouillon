@@ -1,0 +1,12 @@
+body{
+    /* background-color: darkgoldenrod; */
+}
+
+.hide{
+   background-color: blueviolet;
+   padding: 2px;
+   border:  1px solid rgba(137, 43, 226, 0.428);
+}
+.new{
+  border-radius: 30%;
+}
